@@ -2,9 +2,16 @@
 
 Roblox Studio horror escape project. This repository contains the editable place, extracted Lua source, original brief, and task notes.
 
-## Download and open
+## Direct downloads
 
-1. Download PiggyEscapeMVP.rbxlx or the complete PiggyHouseEscape-Download.zip archive.
+- [Download the editable Roblox Studio place (.rbxlx)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyEscapeMVP.rbxlx)
+- [Download all project materials (.zip)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyHouseEscape-Download.zip)
+
+This repository is private, so GitHub sign-in is required to download these files.
+
+## Open in Roblox Studio
+
+1. Download PiggyEscapeMVP.rbxlx or the complete ZIP archive.
 2. Open Roblox Studio and choose File → Open from File, then select the .rbxlx file.
 3. Press Play to test. The project was checked in iPhone XR device simulation; use Test → Device to inspect other screen sizes.
 
