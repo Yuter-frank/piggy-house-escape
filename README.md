@@ -1,35 +1,28 @@
 # Piggy House Escape
 
-Roblox Studio horror escape project. This repository contains the editable place, extracted Lua source, original brief, and task notes.
+Roblox Studio first-person escape horror project. The private repository holds the editable place, source exports, original brief, conversation notes, and Codex handoff.
 
 ## Direct downloads
 
-- [Download the editable Roblox Studio place (.rbxlx)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyEscapeMVP.rbxlx)
-- [Download all project materials (.zip)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyHouseEscape-Download.zip)
+- [Roblox Studio place (.rbxlx)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyEscapeMVP.rbxlx)
+- [Codex-ready complete archive (.zip)](https://github.com/Yuter-frank/piggy-house-escape/raw/refs/heads/main/PiggyHouseEscape-Codex-Ready.zip)
 
-This repository is private, so GitHub sign-in is required to download these files.
+GitHub sign-in with repository access is required.
 
-## Open in Roblox Studio
+## Open and continue
 
-1. Download PiggyEscapeMVP.rbxlx or the complete ZIP archive.
-2. Open Roblox Studio and choose File → Open from File, then select the .rbxlx file.
-3. Press Play to test. The project was checked in iPhone XR device simulation; use Test → Device to inspect other screen sizes.
+1. Download the .rbxlx or Codex-ready ZIP. To continue with Codex, clone this private repository or extract the ZIP and open that folder as the Codex workspace.
+2. Read AGENTS.md and CODEX_HANDOFF.md for the project map, setup steps, source-of-truth notes, and current validation status.
+3. To test the game, open PiggyEscapeMVP.rbxlx in Roblox Studio using File → Open from File, then press Play. Use Test → Device for mobile layouts.
 
-The .rbxlx file is the complete editable place. The files named PiggyGameServer.server.lua and PiggyHUD.client.lua are readable exports of scripts embedded in the place. Editing these .lua files alone does not patch the place automatically.
+The .rbxlx is the complete editable place. The Lua files are readable exports; editing them alone does not update the embedded scripts.
 
 ## Features
 
-- Animated start overlay and three-page Traditional Chinese gameplay guide.
-- First-person camera, PC/mobile controls, sprint stamina, flashlight battery/recharge, timer and key HUD.
-- Four colored key prompts, matching doors, escape requirement, shared team key state and replay reset.
-- Piggy pathfinding pursuit, proximity warning, escape house map, lighting details, and responsive UI.
+- Animated intro and three-page Traditional Chinese gameplay guide.
+- First-person view, PC/mobile controls, sprint stamina, flashlight battery, timer and key HUD.
+- Four colored keys, matching doors, shared team key state, escape requirement, Piggy pathfinding and replay reset.
 
-## Files
+## Included
 
-- PiggyEscapeMVP.rbxlx — editable Roblox Studio project.
-- PiggyGameServer.server.lua — server game flow, keys, doors, escape, timer, Piggy AI.
-- PiggyHUD.client.lua — opening animation, guide, controls, HUD and responsive UI.
-- Google-ncr-url.pptx — original supplied brief.
-- CONVERSATION.md — task conversation excerpts and implementation summary.
-- VERIFICATION.md — checks performed and remaining end-to-end check.
-- PiggyHouseEscape-Download.zip — all project materials in one downloadable archive.
+PiggyEscapeMVP.rbxlx, PiggyGameServer.server.lua, PiggyHUD.client.lua, Google-ncr-url.pptx, CONVERSATION.md, VERIFICATION.md, AGENTS.md, CODEX_HANDOFF.md, and PiggyHouseEscape-Codex-Ready.zip.
